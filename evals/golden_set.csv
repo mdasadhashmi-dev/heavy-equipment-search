@@ -1,0 +1,19 @@
+query,relevant_ids,situation
+Caterpillar digger,1001;1002;1008;1013;1014;1022,type synonym + brand
+tracked excavator,1001;1002;1003;1008;1010;1013;1015;1016;1018;1019;1020;1021;1022;1023;1024;1025;1046;1048;1050,category hierarchy
+wheeled excavator,1014;1017;1047,category hierarchy
+trackhoe,1001;1002;1003;1008;1010;1013;1015;1016;1018;1019;1020;1021;1022;1023;1024;1025;1046;1048;1050,type synonym
+CAT 320,1001;1002;1013,exact model
+CAT 330,1008;1022,exact model
+Zaxis 200,1010;1016,model format
+bulldozer,1004;1005;1026;1027;1028;1049,type synonym
+crawler tractor,1004;1005;1026;1027;1028;1049,type synonym
+front loader,1006;1009;1029;1030;1031;1032,type synonym
+backhoe,1007;1033;1034;1035,type synonym
+50 ton crane,1012;1038;1039,size language
+excavator in Saudi,1015;1018;1020;1046;1050,region
+Doosan excavator,1019;1048,brand variant
+excavator with hammer,1010;1013;1016,attachment synonym
+road roller,1042;1043,type synonym
+dump truck,1044;1045,type synonym
+Komatsu excavator,1003;1015;1023;1050,brand
